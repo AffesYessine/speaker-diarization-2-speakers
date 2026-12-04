@@ -1,0 +1,16 @@
+torch
+torchaudio
+speechbrain
+resemblyzer
+demucs
+noisereduce
+hdbscan
+scikit-learn
+librosa
+soundfile
+pydub
+onnxruntime
+huggingface_hub
+numpy
+matplotlib
+seaborn
